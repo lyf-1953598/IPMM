@@ -23,6 +23,15 @@ cd IPMM
 pip install -r requirements.txt
 ```
 
+### Dataset
+GloVe pretrained https://nlp.stanford.edu/projects/glove/
+
+Personality Related Work And Checkpoints
+https://github.com/jkwieser/personality-prediction-from-text/tree/master
+
+### CheckPoints
+
+https://drive.google.com/file/d/1ih6JwaLID1MtFPzvMKJ7lruXq54MZMed/view?usp=drive_link
 
 ### Training
 
